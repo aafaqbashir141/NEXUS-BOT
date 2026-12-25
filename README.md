@@ -18,3 +18,5 @@ app.add_handler(CommandHandler("start", start))
 
 print("NEXUS BOT RUNNING")
 app.run_polling()
+python-telegram-bot
+
